@@ -1,0 +1,3 @@
+[submodule "rviz"]
+	path = rviz
+	url = https://github.com/ckron/rviz.git
