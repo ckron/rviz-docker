@@ -1,0 +1,11 @@
+services:
+  rviz-docker:
+    build: .
+    volumes:
+      - /home/ubuntu/workspace/rviz:/home/dev/ros2_ws/src/rviz
+      - /tmp/.X11-unix:/tmp/.X11-unix
+    environment:
+      - DISPLAY=:0
+    network_mode: host
+    privileged: true
+    tty: true
