@@ -2,7 +2,7 @@ services:
   rviz-docker:
     build: .
     volumes:
-      - /home/ubuntu/workspace/rviz:/home/dev/ros2_ws/src/rviz
+      - /home/ubuntu/workspace/rviz-docker/rviz:/home/dev/ros2_ws/src/rviz
       - /tmp/.X11-unix:/tmp/.X11-unix
     environment:
       - DISPLAY=:0
